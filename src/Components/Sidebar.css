@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+.sidebar{
+   width: 240px;
+    min-height: 100vh;
+    flex-shrink: 0;
+    background-color: #f8f9fc;
+    box-sizing: border-box;
+    position: fixed;
+}
+
+.dashboard-logo{
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.H-logo{
+    background-color: #673de6;
+    width: 25px;
+    height: 25px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    font-size: 15px;
+    font-weight: bolder;
+}
+
+.logo-name{
+    font-weight: bolder;
+}
+.image{
+    border-bottom: 1px solid lightgray;
+    padding:24px 0 0 15px;
+}
+.candidate-board{
+    padding:15px 0 10px 0;
+    font-size: 12px;
+    color: #5f6275;
+}
+.your-search{
+    color:#707386;
+    font-size:12px;
+}
+.sidebar-options{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding:20px 0 0 15px;
+}
+
+.overview{
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 14px;
+    width: 210px;
+    height: 35px;
+    padding-left: 5px;
+    border-radius: 0.7rem;
+    color: #2b294b;
+}
+.overview:hover{
+    background-color:#f0ecff;
+    color: #673de6;
+    cursor: pointer;
+}
+.overview .sidebar-link{
+    text-decoration: none;
+    color:inherit;
+}
+
+.applications{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    width: 210px;
+    height: 35px;
+    padding-left: 5px;
+    border-radius: 0.7rem;
+    color: #2b294b;
+    
+}
+
+.applications .sidebar-link{
+    text-decoration: none;
+    color:inherit;
+}
+.applications:hover{
+    background-color:#f0ecff;
+    color: #673de6;
+    cursor: pointer;
+}
+.saved-jobs{
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 14px;
+    width: 210px;
+    height: 35px;
+    padding-left: 5px;
+    border-radius: 0.7rem;
+    color: #2b294b;
+   
+}
+.saved-jobs:hover{
+    background-color:#f0ecff;
+    color: #673de6;
+    cursor: pointer;
+}
+.saved-jobs .sidebar-link{
+    text-decoration: none;
+    color:inherit;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+    font-size: 14px;
+    width: 210px;
+    height: 35px;
+    padding-left: 5px;
+    border-radius: 0.7rem;
+    color: #2b294b;
+}
+
+.profile .sidebar-link{
+    text-decoration: none;
+    color:inherit;
+}
+.profile:hover{
+    background-color:#f0ecff;
+    color: #673de6;
+    cursor: pointer;
+}

@@ -1,0 +1,519 @@
+body{
+    font-family: "Inter", sans-serif;
+}
+
+.apply-header{
+    margin-top: 85px;
+    padding-left:200px;
+    padding-top: 35px;
+    height:33vh;
+    background-color:#f0ecff;
+    text-align: center;
+    background-color:#f0ecff;
+}
+
+.company-details{
+    padding-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.job-details{
+    padding-top: 20px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.location-details{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    margin-top: 15px;
+    text-align: center;
+    background-color:#ffffff;
+    width: 150px;
+    height: 30px;
+    border-radius: 0.7rem;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.type-detalis{
+  margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    background-color:#ffffff;
+    width: 100px;
+    height: 30px;
+    border-radius: 0.7rem;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.salary-details{
+      margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    background-color:#ffffff;
+    width: 100px;
+    height: 30px;
+    border-radius: 0.7rem;
+    margin-bottom: 15px;
+    font-size: 13px;
+    
+}
+
+.back-jobs{
+    display: flex;
+    gap: 0.4rem;
+    align-items: center;
+    text-decoration: none;
+    font-size:13px;
+    color:#6b7280;
+}
+
+.company-logo{
+    background-color:#673de6;
+    width: 60px;
+    height: 55px;
+    border-radius: 0.4rem;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.company-namei{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 15px;
+    color: #6b7280;
+}
+
+.apply-section{
+    margin-top: 30px;
+    display: flex;
+    justify-self: center;
+    background-color:#ffffff;
+    border: 1px solid lightgray;
+    width: 800px;
+    height:950px;
+    padding-top:20px;
+    padding-left:30px;
+    box-shadow: 0 4px 15px rgba(31, 41, 55, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 2rem;
+  margin-bottom: 20px;
+}
+
+.apply-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(103, 61, 230, 0.10);
+}
+
+#para1{
+    margin-top: 3px;
+    color:#6b7280;
+    font-size: 14px;
+}
+
+#para2{
+    margin-top: 30px;
+    color: #673de6;
+    font-size: 13px;
+    font-weight: bolder;
+}
+.personal-details {
+    margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.personal-details > div{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    font-size: 15px;
+}
+
+.personal-details input{
+    width: 320px;
+    height: 45px;
+    padding-left: 10px;
+    outline: none;
+    border: 1px solid lightgray;
+    border-radius: 1rem;
+    font-size: 15px;
+}
+
+#para3{
+    margin-top: 30px;
+    color: #673de6;
+    font-size: 13px;
+    font-weight: bolder;
+}
+
+.experience-details {
+    margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+.experience-details > div{
+    display: flex;
+    flex-direction: column;
+    gap:8px;
+    font-size: 15px;
+}
+
+.experience{
+    width: 320px;
+    height: 45px;
+    padding-left: 10px;
+    outline: none;
+    border: 1px solid lightgray;
+    border-radius: 1rem;
+    font-size: 15px;
+}
+.linkdin input{
+    width: 320px;
+    height: 45px;
+    padding-left: 10px;
+    outline: none;
+    border: 1px solid lightgray;
+    border-radius: 1rem;
+    font-size: 15px;
+}
+
+.resume-field{
+    margin-top:30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.resume-label{
+    color: #673de6;
+    font-size: 13px;
+    font-weight: bolder;
+}
+
+.resume-upload{
+    margin-top: 15px;
+    background-color:#f0ecff;
+    width: 100%;
+  box-sizing: border-box;
+    height: 150px;
+    border:2px dashed lightgray;
+    border-radius: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+}
+
+.resume-upload:hover{
+    border: 2px dashed #673de6;
+}
+
+.resume-upload input {
+  display: none;
+}
+
+.resume-upload > small{
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.resume-upload > span{
+    font-weight: bold;
+}
+#para4{
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.text-area{
+    margin-top: 10px;
+    width: 100%;
+  box-sizing: border-box;
+  height: 120px;
+  border:1px solid lightgray;
+  border-radius:1rem;
+  outline: none;
+  padding: 10px 10px 10px 10px;
+}
+
+.text-area:focus{
+    border:1px solid #673de6;
+  box-shadow: 0 0 0 3px rgba(103, 61, 230, 0.12);
+}
+
+.apply-terms{
+    border-top: 1px solid lightgray;
+    padding-top:30px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.agree-terms{
+    display: flex;
+    align-items: center;
+    gap:0.4rem;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.submit-form{
+    width: 180px;
+    height: 40px;
+    color: #ffffff;
+    background-color: #673de6;
+    border: none;
+    outline: none;
+    border-radius: 1rem;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+/* Tablet screens */
+@media (max-width: 1023px) {
+  .apply-header {
+    margin-top:30px;
+    padding:70px 30px 35px;
+    height: auto;
+    min-height: 0;
+    box-sizing: border-box;
+    text-align: left;
+  }
+
+  .company-details {
+    padding-top: 25px;
+    gap: 14px;
+  }
+
+  .job-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 15px;
+  }
+
+  .location-details,
+  .type-detalis,
+  .salary-details {
+    margin: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .apply-section {
+    width: calc(100% - 60px);
+    max-width: 800px;
+    height: auto;
+    margin: 25px auto;
+    padding: 25px;
+    box-sizing: border-box;
+  }
+
+  .job-form {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .personal-details,
+  .experience-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .personal-details input,
+  .experience,
+  .linkdin input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .resume-upload {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .apply-header {
+    margin-top: 30px;
+    padding:90px 25px 18px;
+    height: auto;
+    text-align: left;
+  }
+
+  .company-details {
+    padding-top: 22px;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .company-logo {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+  }
+
+  .company-details h1 {
+    font-size: 22px;
+    overflow-wrap: anywhere;
+  }
+
+  .company-namei {
+    font-size: 13px;
+    margin-top: 6px;
+  }
+
+  .job-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 18px;
+  }
+
+  .location-details,
+  .type-detalis,
+  .salary-details {
+    width: auto;
+    max-width: 100%;
+    min-height: 32px;
+    height: auto;
+    padding: 6px 9px;
+    margin: 0;
+    font-size: 12px;
+    box-sizing: border-box;
+  }
+
+  .apply-section {
+    display: block;
+    width: calc(100% - 28px);
+    height: auto;
+    margin: 20px auto;
+    padding: 22px 16px;
+    border-radius: 18px;
+    box-sizing: border-box;
+  }
+
+  .job-form {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .job-form h1 {
+    font-size: 25px;
+  }
+
+  #para1 {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  /* One input per row */
+  .personal-details,
+  .experience-details {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .personal-details > div,
+  .experience-details > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .personal-details input,
+  .experience,
+  .linkdin input {
+    width: 100%;
+    max-width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+  #para2,
+  #para3 {
+    margin-top: 25px;
+  }
+
+  .resume-field {
+    margin-top: 25px;
+  }
+
+  .resume-upload {
+    width: 100%;
+    height: 140px;
+    padding: 12px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .resume-upload > span {
+    font-size: 14px;
+  }
+
+  #para4 {
+    margin-top: 25px;
+    line-height: 1.5;
+  }
+
+  .text-area {
+    width: 100%;
+    min-height: 120px;
+    box-sizing: border-box;
+    font-size: 14px;
+  }
+
+  /* Checkbox and submit button */
+  .apply-terms {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    margin-top: 25px;
+    padding-top: 20px;
+  }
+
+  .agree-terms {
+    align-items: flex-start;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .agree-terms input {
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+
+  .submit-form {
+    width: 100%;
+    min-height: 44px;
+    height: auto;
+    border-radius: 10px;
+  }
+}

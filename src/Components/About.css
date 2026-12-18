@@ -1,0 +1,81 @@
+/* .about {
+  width: 720px;
+  text-align: center;
+  justify-self: center;
+  margin-top: 180px;
+  margin-bottom: 80px;
+  
+}
+
+.about h1{
+  font-size: 55px;
+  color: black;
+}
+.about p{
+  padding-top: 20px;
+  font-size: 16px;
+  color:#6b7280;
+} */
+
+
+.about {
+  width: 100%;
+  max-width: 720px;
+  padding: 0 24px;
+  text-align: center;
+  margin: 180px auto 80px;
+  box-sizing: border-box;
+}
+
+.about h1 {
+  font-size: 55px;
+  color: black;
+}
+
+.about p {
+  padding-top: 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #6b7280;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .about {
+    margin-top: 150px;
+    margin-bottom: 60px;
+  }
+
+  .about h1 {
+    font-size: 42px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .about {
+    padding: 0 20px;
+    margin-top: 130px;
+    margin-bottom: 45px;
+  }
+
+  .about h1 {
+    font-size: 32px;
+  }
+
+  .about p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 350px) {
+  .about h1 {
+    font-size: 28px;
+  }
+
+  .about p {
+    font-size: 14px;
+  }
+}

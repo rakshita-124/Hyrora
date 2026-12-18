@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background-color: #ffffff;
+}
+
+
+.nav-link img{
+    width: 150px;
+    height: 50px;
+}
+
+.nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 15px 30px;
+    width: 100%;
+    cursor: pointer;
+    border: 1px solid lightgray;
+    position: fixed;
+    top: 0;
+    left: 0; 
+    z-index: 1000;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+.nav-link{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-link a {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  color: black;
+  
+}
+
+.form{
+    display: flex;
+    gap: 30px;
+}
+
+.login{
+    width: 130px;
+    height: 40px;
+    border-radius: 0.6rem;
+    border: 1px solid #6b7280;
+    text-align: center;
+    background-color: #ffffff;
+    color: black;
+    padding-top: 9px;
+     text-decoration: none;
+}
+
+.signup{
+    width: 130px;
+    height: 40px;
+    border-radius: 0.6rem;
+    border: none;
+    text-align: center;
+    background-color: #673de6;;
+    color: white;
+     text-decoration: none;
+     padding-top: 9px;
+} 
+
+
+/* Responsive navbar — tablet */
+@media (max-width: 900px) {
+    .nav {
+        padding: 12px 18px;
+    }
+
+    .nav-link {
+        gap: 18px;
+    }
+
+    .nav-link img {
+        width: 120px;
+        height: auto;
+    }
+
+    .form {
+        gap: 12px;
+    }
+
+    .login,
+    .signup {
+        width: 90px;
+        height: 38px;
+        padding-top: 9px;
+    }
+}
+
+/* Responsive navbar — mobile */
+@media (max-width: 600px) {
+    .nav {
+        position: fixed;
+        padding: 10px 12px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-link {
+        width: 100%;
+        gap: 14px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .nav-link img {
+        width: 95px;
+        height: auto;
+    }
+
+    .nav-link a {
+        font-size: 13px;
+    }
+
+    .form {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .login,
+    .signup {
+        width: 110px;
+        height: 36px;
+        padding-top: 8px;
+        font-size: 13px;
+    }
+}
